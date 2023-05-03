@@ -8,6 +8,10 @@ The most straightforward way to get compatibility is to just build on an old dis
 
 There are hackier ways: you can try [using headers which force linking with older glibc versions](https://github.com/wheybags/glibc_version_header). Or you might be able to [patch your executable to downgrade glibc symbols after compiling](https://github.com/wheybags/glibc_version_header/issues/28). You'd be treading new ground if you made these reliable and easy.
 
+## Library search
+
+- [gcc - What's the difference between -rpath and -L? - Stack Overflow](https://stackoverflow.com/questions/8482152/whats-the-difference-between-rpath-and-l)
+
 ## Packaging
 
 ### Self-contained folder or AppImage
